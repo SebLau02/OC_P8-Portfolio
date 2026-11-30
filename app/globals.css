@@ -97,6 +97,17 @@ html {
   gap: var(--space-3) var(--space-6);
   align-items: center;
 }
+/* Bouton « Afficher mon e-mail » : même apparence qu'un lien */
+:where(.email-reveal) {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
 .contact-email {
   font-size: 22px;
   line-height: 28px;

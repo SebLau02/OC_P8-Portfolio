@@ -13,7 +13,6 @@ export const site = {
   name: "Sébastien Lau",
   role: "Développeur Full Stack",
   stackLine: "React / Next.js / Ruby on Rails",
-  email: "sebastien.lau2021@gmail.com",
   github: "https://github.com/SebLau02",
   githubLabel: "github.com/SebLau02",
   linkedin: null as string | null, // à renseigner : "https://www.linkedin.com/in/..."

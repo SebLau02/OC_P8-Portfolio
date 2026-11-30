@@ -16,7 +16,6 @@ export function personSchema() {
     jobTitle: site.role,
     url: siteUrl,
     image: `${siteUrl}/profile.jpg`,
-    email: `mailto:${site.email}`,
     sameAs: [site.github, site.linkedin].filter(Boolean),
     knowsAbout: [
       "React",

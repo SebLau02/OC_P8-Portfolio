@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CvButton } from "@/components/CvButton";
+import { EmailLink } from "@/components/EmailLink";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SectionHead } from "@/components/SectionHead";
 import { getProject, getSlugs, toCardData } from "@/lib/projects";
@@ -46,9 +47,7 @@ export default function HomePage() {
             <a className="ds-link-arrow" href={site.github} rel="noopener noreferrer">
               {site.githubLabel} <span className="ds-arrow">↗</span>
             </a>
-            <a className="ds-link-arrow" href={`mailto:${site.email}`}>
-              {site.email} <span className="ds-arrow">→</span>
-            </a>
+            <EmailLink className="ds-link-arrow" arrow />
           </div>
         </div>
       </section>
@@ -205,9 +204,7 @@ export default function HomePage() {
                 ? `Je cherche un poste de développeur full stack, à partir de ${site.availability.toLowerCase()}. Mon CV et mon code sont à portée de clic, le plus simple pour échanger reste l'email.`
                 : `Je suis actuellement développeur full stack chez ${site.employer}. Pour parler code, technique ou opportunités, le plus simple reste l'email.`}
             </p>
-            <a className="ds-link contact-email" href={`mailto:${site.email}`}>
-              {site.email}
-            </a>
+            <EmailLink className="ds-link contact-email" />
             <div className="contact-actions">
               <CvButton />
               <a className="ds-link-arrow" href={site.github} rel="noopener noreferrer">

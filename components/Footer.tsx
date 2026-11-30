@@ -1,5 +1,6 @@
 import { site } from "@/lib/site";
 import { CvButton } from "./CvButton";
+import { EmailLink } from "./EmailLink";
 
 export function Footer() {
   return (
@@ -10,9 +11,7 @@ export function Footer() {
           <p className="ds-text-sm" style={{ color: "var(--foreground-secondary)" }}>
             Développeur Web
           </p>
-          <a className="ds-link" href={`mailto:${site.email}`}>
-            {site.email}
-          </a>
+          <EmailLink className="ds-link" />
         </div>
         <div className="ds-footer-col">
           <p className="ds-label">Liens</p>
