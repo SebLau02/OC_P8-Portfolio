@@ -10,6 +10,9 @@
   },
   "observability": { "enabled": true },
 
+  // Application Popote : sauvegarde et partage des recettes (app/api/popote).
+  "r2_buckets": [{ "binding": "POPOTE_BUCKET", "bucket_name": "popote" }],
+
   // Domaine personnalisé : crée le DNS et le certificat au déploiement.
   // La zone doit être « Active » dans le compte Cloudflare.
   "routes": [{ "pattern": "sebastienlau.fr", "custom_domain": true }]
