@@ -33,6 +33,7 @@ export const projectOrder = [
   "lfsf",
   "fairplays",
   "fishbrain",
+  "popote",
 ];
 
 /** Projets mis en avant sur l'accueil. */
@@ -59,6 +60,10 @@ export const cardMeta: Record<string, { status: string; tags: string[] }> = {
   fishbrain: {
     status: "En ligne",
     tags: ["Projet perso", "Next.js", "Extension Chrome"],
+  },
+  popote: {
+    status: "Disponible",
+    tags: ["Projet perso", "Mobile", "React Native"],
   },
 };
 
